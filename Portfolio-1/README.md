@@ -1,6 +1,6 @@
 # Melkamu Tech — Personal Portfolio
 
-Welcome to **Melkamu Tech**, my personal developer portfolio. This repository brings together my web development work, programming exercises, and academic software projects in one place.
+Welcome to **My Personal Portfolio**, my personal developer portfolio. This repository brings together my web development work, programming exercises, and academic software projects in one place.
 
 The portfolio is designed to introduce me, present the projects I have built, and make it easy for visitors to explore the source files and try the available demonstrations.
 
