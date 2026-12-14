@@ -183,3 +183,15 @@ button {
         animation-iteration-count: 1 !important;
     }
 }
+.social {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    padding: 20px 0; 
+}
+.social-link {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
