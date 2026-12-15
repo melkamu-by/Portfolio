@@ -34,7 +34,7 @@ The portfolio is designed to introduce me, present the projects I have built, an
 
 ## About the Portfolio
 
-Melkamu Tech is a personal portfolio website created to showcase my development journey and practical programming experience. It includes small front-end applications, student registration interfaces, and larger academic system-development work.
+This portfolio website is a personal portfolio website created to showcase my development journey and practical programming experience. It includes small front-end applications, student registration interfaces, and larger academic system-development work.
 
 The website uses a dark visual theme with gradient accents and project cards. Each project entry gives visitors a short explanation and a link to open the project.
 
